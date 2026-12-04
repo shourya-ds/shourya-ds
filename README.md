@@ -54,6 +54,7 @@ A responsive restaurant website developed using HTML and CSS.
 
 - GitHub: https://github.com/shourya-ds
 - LinkedIn: https://www.linkedin.com/in/shourya-sharma-22276842a
+- Email: shouryasharma2506@gmail.com
 
 ---
 
